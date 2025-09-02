@@ -29,5 +29,5 @@ button:hover{
 }
 button:active{
     position: relative;
-    left: 1px;
+    top: 1px;
 }
